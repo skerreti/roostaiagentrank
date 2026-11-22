@@ -1,6 +1,6 @@
 {
-  "edition": "2026-11-15",
-  "generated_at": "2026-11-15T20:08:43.952Z",
+  "edition": "2026-11-22",
+  "generated_at": "2026-11-22T20:55:34.994Z",
   "methodology_version": "1.0",
   "categories": {
     "crypto": {
@@ -10,14 +10,14 @@
         {
           "name": "QuickNode",
           "tagline": "RPC, streams and on-chain infrastructure",
-          "score": 95,
+          "score": 94,
           "agent_score": 98,
           "coverage_score": 96,
           "mcp": true,
           "free": true,
-          "weekly_reason": "The provider continues to show strong momentum in agent readiness and ecosystem integration, with active deployment of MCP server cards, AI agent cards, x402 payment protocol endpoints, a public OpenAPI specification, and comprehensive llms.txt documentation visible in the current evidence.",
-          "delta": 1,
-          "delta_label": "↑1",
+          "weekly_reason": "Evidence indicates ongoing agent readiness and ecosystem integration, including MCP server cards, AI agent cards, x402 payment endpoints, public OpenAPI specification, and llms.txt documentation.",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://www.quicknode.com/",
             "https://www.quicknode.com/docs"
@@ -25,14 +25,33 @@
           "confidence": 95
         },
         {
+          "name": "GoldRush",
+          "tagline": "Multichain blockchain and wallet data API with agent-ready x402 and MCP support.",
+          "score": 93,
+          "agent_score": 94,
+          "coverage_score": 96,
+          "mcp": true,
+          "free": true,
+          "weekly_reason": "Evidence shows active agent-focused updates: GoldRush skills install command for Claude Code/Codex/Cursor/Gemini CLI, x402 pay-per-request for autonomous agents, MCP connect and WebMCP scripts in docs, a new Fund Flow Tracer on the homepage, and a docs overview modification date of 2026-11-20.",
+          "delta": 1,
+          "delta_label": "↑1",
+          "evidence_urls": [
+            "https://goldrush.dev/",
+            "https://goldrush.dev/docs/",
+            "https://goldrush.dev/docs/overview/",
+            "https://goldrush.dev/docs/changelog"
+          ],
+          "confidence": 88
+        },
+        {
           "name": "Dune",
-          "tagline": "On-chain analytics and query platform",
-          "score": 94,
-          "agent_score": 92,
+          "tagline": "The industry standard for onchain data",
+          "score": 92,
+          "agent_score": 90,
           "coverage_score": 98,
           "mcp": true,
           "free": true,
-          "weekly_reason": "Recent documentation update (2026-06-08) and prominent Market Data Feeds banner indicate active feature development and ecosystem engagement.",
+          "weekly_reason": "Homepage prominently features Market Data Feeds banner (active through 2026-11-30) and documentation shows recent updates (2026-11-20) with AI-agent friendly markdown/llms.txt support, indicating active feature development and ecosystem engagement.",
           "delta": -1,
           "delta_label": "↓1",
           "evidence_urls": [
@@ -42,38 +61,19 @@
           "confidence": 92
         },
         {
-          "name": "GoldRush",
-          "tagline": "Multi-chain blockchain and wallet data",
-          "score": 91,
-          "agent_score": 92,
-          "coverage_score": 96,
-          "mcp": true,
-          "free": true,
-          "weekly_reason": "Homepage shows a new 'Strategy Backtest' product (describe a strategy or paste Pine Script, backtest on Hyperliquid candles), docs overview shows a 2026-11-12 modification date, and there is an active AI-agent push: 'Install the GoldRush skills' for Claude Code/Codex/Cursor/Gemini CLI, x402 pay-per-request for autonomous agents, and an MCP connect script in the docs. Prior changelog items (transaction classification, Hyperliquid order book diffs, Arc Chain) support continued momentum.",
-          "delta": 3,
-          "delta_label": "↑3",
-          "evidence_urls": [
-            "https://goldrush.dev/",
-            "https://goldrush.dev/docs/",
-            "https://goldrush.dev/docs/overview/",
-            "https://goldrush.dev/docs/changelog"
-          ],
-          "confidence": 84
-        },
-        {
           "name": "DeFiLlama",
           "tagline": "DeFi protocol, TVL, yields, stablecoins and DEX data",
-          "score": 90,
+          "score": 91,
           "agent_score": 95,
-          "coverage_score": 90,
+          "coverage_score": 95,
           "mcp": true,
           "free": true,
           "weekly_reason": "No explicit dated recent changes or updates are visible in the scraped pages; an MCP server with 23 tools and multiple AI client integrations exists, but recency is not evidenced, so momentum defaults to 50 per rubric.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://defillama.com/docs/api",
-            "https://defillama.com/mcp"
+            "https://fillama.com/mcp"
           ],
           "confidence": 90
         },
@@ -81,11 +81,11 @@
           "name": "Alchemy",
           "tagline": "Blockchain RPC, APIs and developer infrastructure",
           "score": 90,
-          "agent_score": 90,
+          "agent_score": 95,
           "coverage_score": 95,
           "mcp": true,
           "free": true,
-          "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity in the provided materials; defaulting to 50 per rubric.",
+          "weekly_reason": "Homepage surfaces a 'New HyperCore is now live on Alchemy' announcement, but the materials contain no dated recent changes, new agent features, or MCP/ecosystem activity; defaulting to 50 per rubric.",
           "delta": 0,
           "delta_label": "—",
           "evidence_urls": [
@@ -95,16 +95,33 @@
           "confidence": 90
         },
         {
+          "name": "CoinGecko",
+          "tagline": "Broad crypto market data and AI-agent/MCP tooling",
+          "score": 84,
+          "agent_score": 85,
+          "coverage_score": 95,
+          "mcp": true,
+          "free": false,
+          "weekly_reason": "2026-dated API comparison pages indicate ongoing site updates and active ecosystem presence, but no specific new agent feature or recent change is detailed in the supplied evidence.",
+          "delta": 1,
+          "delta_label": "↑1",
+          "evidence_urls": [
+            "https://www.coingecko.com/en/api",
+            "https://www.coingecko.com/learn/best-cryptocurrency-apis"
+          ],
+          "confidence": 88
+        },
+        {
           "name": "Bitquery",
           "tagline": "Multi-chain indexed blockchain and DEX data",
-          "score": 86,
+          "score": 84,
           "agent_score": 92,
           "coverage_score": 95,
           "mcp": true,
           "free": false,
-          "weekly_reason": "Docs homepage shows a new 'Bitquery Data Store' Parquet export announcement, the site banner advertises new pricing plans from $49/mo, and an MCP Server entry is now in the docs nav alongside V2 GraphQL/WS/Kafka/gRPC interfaces — visible recent product activity, but no dated changelog in evidence.",
-          "delta": -2,
-          "delta_label": "↓2",
+          "weekly_reason": "Docs homepage shows a new Bitquery Data Store Parquet export announcement, the site banner advertises new pricing plans from $49/mo, and an MCP Server entry is now in the docs nav alongside V2 GraphQL/WS/Kafka/gRPC interfaces; visible recent product activity, but no dated changelog in evidence.",
+          "delta": -1,
+          "delta_label": "↓1",
           "evidence_urls": [
             "https://bitquery.io/",
             "https://docs.bitquery.io/",
@@ -113,50 +130,16 @@
           "confidence": 82
         },
         {
-          "name": "CoinGecko",
-          "tagline": "Broad crypto market data and AI-agent/MCP tooling",
-          "score": 85,
-          "agent_score": 85,
-          "coverage_score": 95,
-          "mcp": true,
-          "free": false,
-          "weekly_reason": "2026-dated API comparison pages indicate ongoing site updates and active ecosystem presence",
-          "delta": 0,
-          "delta_label": "—",
-          "evidence_urls": [
-            "https://www.coingecko.com/en/api",
-            "https://www.coingecko.com/learn/best-cryptocurrency-apis"
-          ],
-          "confidence": 90
-        },
-        {
-          "name": "Moralis",
-          "tagline": "Wallet, token, DeFi and blockchain APIs",
-          "score": 80,
-          "agent_score": 77,
-          "coverage_score": 83,
-          "mcp": false,
-          "free": false,
-          "weekly_reason": "On 2025-11-05 the Web3 AI Agent API page and its article 'Web3 AI Agent API | Real-Time Crypto Data for AI Agents | Moralis' were updated, adding real-time crypto data for AI agents and showing recent activity.",
-          "delta": 2,
-          "delta_label": "↑2",
-          "evidence_urls": [
-            "https://moralis.com/",
-            "https://moralis.com/api/web3-ai-agents/"
-          ],
-          "confidence": 73
-        },
-        {
           "name": "The Graph",
           "tagline": "Decentralized blockchain indexing",
-          "score": 79,
+          "score": 76,
           "agent_score": 70,
           "coverage_score": 82,
           "mcp": false,
           "free": true,
           "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity in the provided sources.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 1,
+          "delta_label": "↑1",
           "evidence_urls": [
             "https://thegraph.com/",
             "https://thegraph.com/docs/"
@@ -164,16 +147,33 @@
           "confidence": 65
         },
         {
+          "name": "Moralis",
+          "tagline": "Wallet, token, DeFi and blockchain APIs",
+          "score": 74,
+          "agent_score": 75,
+          "coverage_score": 83,
+          "mcp": false,
+          "free": false,
+          "weekly_reason": "On 2025-11-05 the Web3 AI Agent API page and its article 'Web3 AI Agent API | Real-Time Crypto Data for AI Agents | Moralis' were updated, adding real-time crypto data for AI agents and showing recent activity.",
+          "delta": -1,
+          "delta_label": "↓1",
+          "evidence_urls": [
+            "https://moralis.com/",
+            "https://moralis.com/api/web3-ai-agents/"
+          ],
+          "confidence": 75
+        },
+        {
           "name": "Etherscan",
           "tagline": "Ethereum explorer and blockchain API",
-          "score": 68,
+          "score": 73,
           "agent_score": 50,
           "coverage_score": 75,
           "mcp": false,
           "free": true,
-          "weekly_reason": "Documentation last modified on 2026-11-04 and hosted on actively maintained Mintlify; no specific new agent features or MCP expansions detailed.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "weekly_reason": "Documentation last modified on 2026-11-04 on actively maintained Mintlify platform; no evidence of recent agent features, MCP expansions, or ecosystem activity changes.",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://etherscan.io/",
             "https://docs.etherscan.io/"
@@ -189,12 +189,12 @@
         {
           "name": "Twelve Data",
           "tagline": "Multi-asset market data and technical indicators",
-          "score": 90,
-          "agent_score": 95,
+          "score": 89,
+          "agent_score": 92,
           "coverage_score": 95,
           "mcp": true,
           "free": true,
-          "weekly_reason": "Homepage banner announces Now Live: Cboe Europe real-time data for all major European stocks, indicating recent ecosystem activity and updates.",
+          "weekly_reason": "Homepage banner announces 'Now Live: Cboe Europe real-time data for all major European stocks,' indicating recent ecosystem activity and updates.",
           "delta": 0,
           "delta_label": "—",
           "evidence_urls": [
@@ -204,33 +204,16 @@
           "confidence": 90
         },
         {
-          "name": "Intrinio",
-          "tagline": "Market data, fundamentals and options",
-          "score": 89,
-          "agent_score": 90,
-          "coverage_score": 85,
-          "mcp": true,
-          "free": true,
-          "weekly_reason": "Homepage source shows 'Last Published: Fri Nov 13 2026', and the main navigation prominently features an 'MCP Server' link with a 'New' badge, indicating active, recent development in agent-tooling and high weekly momentum.",
-          "delta": 3,
-          "delta_label": "↑3",
-          "evidence_urls": [
-            "https://intrinio.com/",
-            "https://docs.intrinio.com/"
-          ],
-          "confidence": 88
-        },
-        {
           "name": "Trading Economics",
           "tagline": "Macro, economic indicators and market data",
-          "score": 88,
+          "score": 87,
           "agent_score": 85,
           "coverage_score": 88,
           "mcp": true,
           "free": true,
           "weekly_reason": "Docs site rebuilt with Hugo 0.157.0, explicit MCP support page, and maintained language SDKs (Python, NodeJS, R, GitHub examples) show recent ecosystem activity.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 1,
+          "delta_label": "↑1",
           "evidence_urls": [
             "https://tradingeconomics.com/",
             "https://docs.tradingeconomics.com/"
@@ -238,31 +221,66 @@
           "confidence": 90
         },
         {
-          "name": "Finnhub",
-          "tagline": "Market data, fundamentals, news and WebSockets",
-          "score": 83,
-          "agent_score": 70,
-          "coverage_score": 95,
-          "mcp": false,
-          "free": true,
-          "weekly_reason": "Homepage announcement confirms newly available Global Filings, Transcripts, and Presentations data, and the docs expose a recently added AI Chat API (AIChatBody, AIChatMessage, AIChatResponse schemas with streaming support), indicating active updates relevant to agent workflows; no MCP or other agent-protocol evidence found.",
-          "delta": -1,
-          "delta_label": "↓1",
-          "evidence_urls": [
-            "https://finnhub.io/",
-            "https://finnhub.io/docs/api"
-          ],
-          "confidence": 82
-        },
-        {
-          "name": "Alpha Vantage",
-          "tagline": "Stocks, FX, crypto, fundamentals and macro",
-          "score": 80,
+          "name": "Intrinio",
+          "tagline": "Market data, fundamentals and options",
+          "score": 86,
           "agent_score": 80,
           "coverage_score": 90,
           "mcp": true,
           "free": true,
-          "weekly_reason": "Recent site update in November 2026 shows maintenance but no new agent features; moderate weekly momentum.",
+          "weekly_reason": "The homepage displays 'Last Published: Fri Nov 20 2026' and prominently features an 'MCP Server' link labeled 'New', indicating recent updates and active agent-tooling development.",
+          "delta": -1,
+          "delta_label": "↓1",
+          "evidence_urls": [
+            "https://intrinio.com/",
+            "https://docs.intrinio.com/"
+          ],
+          "confidence": 88
+        },
+        {
+          "name": "Finnhub",
+          "tagline": "Market data, fundamentals, news and WebSockets",
+          "score": 85,
+          "agent_score": 72,
+          "coverage_score": 95,
+          "mcp": false,
+          "free": true,
+          "weekly_reason": "Homepage announces Global Filings, Transcripts, and Presentations data availability, and the API docs expose AI Chat schemas with streaming support, indicating recent updates relevant to agent workflows; no MCP evidence found.",
+          "delta": 0,
+          "delta_label": "—",
+          "evidence_urls": [
+            "https://finnhub.io/",
+            "https://finnhub.io/docs/api"
+          ],
+          "confidence": 84
+        },
+        {
+          "name": "Alpaca",
+          "tagline": "Market data plus brokerage and trading APIs",
+          "score": 83,
+          "agent_score": 88,
+          "coverage_score": 85,
+          "mcp": true,
+          "free": false,
+          "weekly_reason": "Homepage banner announces Alpaca's MCP Server for natural-language trading, indicating recent agent-focused feature activity.",
+          "delta": 2,
+          "delta_label": "↑2",
+          "evidence_urls": [
+            "https://alpaca.markets/",
+            "https://docs.alpaca.markets/",
+            "https://alpaca.markets/mcp-server"
+          ],
+          "confidence": 78
+        },
+        {
+          "name": "Alpha Vantage",
+          "tagline": "Stocks, FX, crypto, fundamentals and macro",
+          "score": 81,
+          "agent_score": 70,
+          "coverage_score": 90,
+          "mcp": true,
+          "free": true,
+          "weekly_reason": "Recent site update in November 2026 shows maintenance but no new agent features; neutral weekly momentum.",
           "delta": -1,
           "delta_label": "↓1",
           "evidence_urls": [
@@ -275,14 +293,14 @@
         {
           "name": "Massive (Polygon)",
           "tagline": "US market data, quotes, trades, fundamentals and WebSockets",
-          "score": 78,
+          "score": 73,
           "agent_score": 48,
           "coverage_score": 85,
           "mcp": false,
           "free": true,
-          "weekly_reason": "The homepage features a 'What's new' announcement for 'Unusual Options & Historical Open Interest', indicating recent product/API updates, but no specific agent features, MCP integrations, or ecosystem activities are visible in the provided text.",
-          "delta": 1,
-          "delta_label": "↑1",
+          "weekly_reason": "Homepage features a 'What's new' announcement for 'Unusual Options & Historical Open Interest', indicating recent product/API updates, but no specific agent features, MCP integrations, or ecosystem activities are visible in the provided text.",
+          "delta": -1,
+          "delta_label": "↓1",
           "evidence_urls": [
             "https://massive.com/",
             "https://massive.com/docs"
@@ -290,27 +308,9 @@
           "confidence": 75
         },
         {
-          "name": "Alpaca",
-          "tagline": "Market data plus brokerage and trading APIs",
-          "score": 77,
-          "agent_score": 85,
-          "coverage_score": 85,
-          "mcp": true,
-          "free": false,
-          "weekly_reason": "Homepage banner announces Alpaca's MCP Server for natural-language trading, indicating recent agent-focused feature activity.",
-          "delta": -1,
-          "delta_label": "↓1",
-          "evidence_urls": [
-            "https://alpaca.markets/",
-            "https://docs.alpaca.markets/",
-            "https://alpaca.markets/mcp-server"
-          ],
-          "confidence": 76
-        },
-        {
           "name": "Nasdaq Data Link",
           "tagline": "Financial and economic datasets",
-          "score": 55,
+          "score": 57,
           "agent_score": 30,
           "coverage_score": 75,
           "mcp": false,
@@ -327,14 +327,14 @@
         {
           "name": "Financial Modeling Prep",
           "tagline": "Fundamentals, statements, ratios and market data",
-          "score": 39,
-          "agent_score": 30,
-          "coverage_score": 20,
+          "score": 31,
+          "agent_score": 20,
+          "coverage_score": 25,
           "mcp": false,
           "free": false,
-          "weekly_reason": "No recent changes, new agent features, or ecosystem activity detected; direct source URLs return 403 Forbidden and search results are empty, indicating inaccessible site and lack of fresh updates.",
-          "delta": 1,
-          "delta_label": "↑1",
+          "weekly_reason": "No recent changes, new agent features, or ecosystem activity detected; both direct source URLs return 403 Forbidden and search results are empty, so weekly momentum evidence is absent (default 50).",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://financialmodelingprep.com/",
             "https://site.financialmodelingprep.com/developer/docs"
@@ -344,14 +344,14 @@
         {
           "name": "Tiingo",
           "tagline": "Curated market and fundamental data",
-          "score": 33,
+          "score": 25,
           "agent_score": 15,
           "coverage_score": 25,
           "mcp": false,
           "free": false,
           "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity; homepage and documentation returned only shell HTML without changelog or agent-related announcements.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://www.tiingo.com/",
             "https://www.tiingo.com/documentation/"
@@ -366,13 +366,13 @@
       "rankings": [
         {
           "name": "Bitquery",
-          "tagline": "On-chain trades, wallets and DEX intelligence with real-time meme coin and DEX data streams",
+          "tagline": "On-chain trades, wallets and DEX intelligence",
           "score": 90,
           "agent_score": 90,
-          "coverage_score": 92,
+          "coverage_score": 90,
           "mcp": true,
           "free": true,
-          "weekly_reason": "Evidence shows active momentum: new pricing plans starting at $49/mo, Bitquery Data Store for bulk Parquet datasets, and documented MCP Server support alongside GraphQL, WebSocket, Kafka, Solana gRPC and cloud exports.",
+          "weekly_reason": "New pricing plans starting at $49/mo, Bitquery Data Store for bulk Parquet datasets, and documented MCP Server support alongside GraphQL, WebSocket, Kafka, Solana gRPC and cloud exports.",
           "delta": 0,
           "delta_label": "—",
           "evidence_urls": [
@@ -383,15 +383,15 @@
         },
         {
           "name": "Solana Tracker",
-          "tagline": "Solana token and memecoin data",
-          "score": 88,
+          "tagline": "Solana token and memecoin data API with trading terminal and DEX coverage.",
+          "score": 89,
           "agent_score": 94,
           "coverage_score": 91,
           "mcp": false,
           "free": false,
-          "weekly_reason": "Documentation shows explicit AI agent support with Markdown alternate links and an llms.txt index, indicating recent updates to improve agent readiness and discoverability.",
-          "delta": 3,
-          "delta_label": "↑3",
+          "weekly_reason": "Docs expose Markdown alternates and an /llms.txt index for AI agents, while the homepage and docs show active product surface including 70+ endpoints, WebSocket streams, Memescope, and 71 DEXes; no explicit MCP support is evidenced.",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://solanatracker.io/",
             "https://docs.solanatracker.io/"
@@ -401,98 +401,98 @@
         {
           "name": "LunarCrush",
           "tagline": "Social sentiment, mentions, creators and topics",
-          "score": 84,
+          "score": 82,
           "agent_score": 90,
           "coverage_score": 80,
           "mcp": true,
           "free": true,
           "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity in the provided material; default set to 50.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://lunarcrush.com/",
             "https://lunarcrush.com/en/developers/api"
           ],
-          "confidence": 88
-        },
-        {
-          "name": "GeckoTerminal",
-          "tagline": "DEX pools, trending/new pools and OHLCV",
-          "score": 80,
-          "agent_score": 85,
-          "coverage_score": 85,
-          "mcp": false,
-          "free": true,
-          "weekly_reason": "No evidence of recent changes or new agent features in provided sources.",
-          "delta": -1,
-          "delta_label": "↓1",
-          "evidence_urls": [
-            "https://api.geckoterminal.com/docs/"
-          ],
-          "confidence": 78
-        },
-        {
-          "name": "Birdeye",
-          "tagline": "Real-time DEX/token trading and wallet analytics",
-          "score": 77,
-          "agent_score": 65,
-          "coverage_score": 80,
-          "mcp": false,
-          "free": true,
-          "weekly_reason": "No recent agent-specific updates or MCP features found in the fetched evidence; weekly momentum was absent and scored at 50.",
-          "delta": -1,
-          "delta_label": "↓1",
-          "evidence_urls": [
-            "https://birdeye.so/",
-            "https://docs.birdeye.so/"
-          ],
-          "confidence": 85
+          "confidence": 86
         },
         {
           "name": "Helius",
           "tagline": "Solana RPC, APIs and indexed data",
-          "score": 76,
-          "agent_score": 88,
+          "score": 67,
+          "agent_score": 90,
           "coverage_score": 65,
           "mcp": true,
           "free": true,
-          "weekly_reason": "The provider shows strong momentum with recent agent-friendly updates, including the implementation of an ARD link (/.well-known/ard.json) for agentic resource discovery, a migration to Mintlify docs with llms.txt and Markdown access for AI agents, and the release of Gatekeeper (Beta) for lower latency.",
-          "delta": 1,
-          "delta_label": "↑1",
+          "weekly_reason": "Evidence shows agent-friendly discovery via /.well-known/ard.json and Mintlify documentation with llms.txt and Markdown access, supporting recent agent-oriented updates.",
+          "delta": 2,
+          "delta_label": "↑2",
           "evidence_urls": [
             "https://www.helius.dev/",
             "https://www.helius.dev/docs"
           ],
-          "confidence": 82
+          "confidence": 76
+        },
+        {
+          "name": "Birdeye",
+          "tagline": "Real-time DEX/token trading and wallet analytics",
+          "score": 65,
+          "agent_score": 65,
+          "coverage_score": 85,
+          "mcp": false,
+          "free": true,
+          "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity in the fetched evidence; weekly momentum absent and scored at 50 per rubric.",
+          "delta": 0,
+          "delta_label": "—",
+          "evidence_urls": [
+            "https://birdeye.so/",
+            "https://docs.birdeye.so/"
+          ],
+          "confidence": 75
         },
         {
           "name": "DEX Screener",
           "tagline": "Cross-chain DEX pair discovery, liquidity and token signals",
-          "score": 64,
-          "agent_score": 60,
-          "coverage_score": 88,
+          "score": 60,
+          "agent_score": 55,
+          "coverage_score": 85,
           "mcp": false,
           "free": false,
           "weekly_reason": "No recent changes, new agent features, or ecosystem activity are evident in the supplied evidence; weekly momentum set to neutral 50 per rubric.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 1,
+          "delta_label": "↑1",
           "evidence_urls": [
             "https://dexscreener.com/",
             "https://docs.dexscreener.com/api/reference"
+          ],
+          "confidence": 68
+        },
+        {
+          "name": "GeckoTerminal",
+          "tagline": "DEX pools, trending/new pools and OHLCV",
+          "score": 57,
+          "agent_score": 70,
+          "coverage_score": 60,
+          "mcp": false,
+          "free": true,
+          "weekly_reason": "No evidence of recent changes or new agent features in provided sources.",
+          "delta": -3,
+          "delta_label": "↓3",
+          "evidence_urls": [
+            "https://api.geckoterminal.com/docs/"
           ],
           "confidence": 72
         },
         {
           "name": "Nansen",
           "tagline": "Smart-money and wallet intelligence",
-          "score": 37,
-          "agent_score": 30,
-          "coverage_score": 80,
-          "mcp": false,
+          "score": 55,
+          "agent_score": 45,
+          "coverage_score": 75,
+          "mcp": true,
           "free": false,
-          "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem momentum; only a general site publish date of Nov 4, 2026 is present.",
-          "delta": 2,
-          "delta_label": "↑2",
+          "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem momentum; only site publish dates observed.",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://www.nansen.ai/",
             "https://docs.nansen.ai/"
@@ -508,8 +508,8 @@
           "mcp": false,
           "free": false,
           "weekly_reason": "No evidence of recent changes, new agent features, or ecosystem activity found in the provided sources; default momentum score of 50 applied.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
             "https://defined.fi/",
             "https://docs.defined.fi/"
@@ -519,15 +519,16 @@
         {
           "name": "Santiment",
           "tagline": "On-chain and social analytics",
-          "score": 30,
+          "score": 28,
           "agent_score": 20,
           "coverage_score": 25,
           "mcp": false,
           "free": false,
           "weekly_reason": "No evidence of recent API changes, new agent features, or ecosystem activity; default weekly momentum score of 50.",
-          "delta": -1,
-          "delta_label": "↓1",
+          "delta": 0,
+          "delta_label": "—",
           "evidence_urls": [
+            "https://app.santiment.net/",
             "https://academy.santiment.net/"
           ],
           "confidence": 35
